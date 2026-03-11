@@ -1,0 +1,27 @@
+# WordPress core
+app/public/wp-admin/
+app/public/wp-includes/
+
+# wp-content που δεν θέλουμε να ανεβεί (uploads, cache, plugins/themes τρίτων)
+app/public/wp-content/uploads/
+app/public/wp-content/cache/
+app/public/wp-content/upgrade/
+
+# Αν θέλεις να ανεβάζεις μόνο custom themes/plugins, αγνόησε τις παρακάτω
+# wp-content/plugins/*
+# wp-content/themes/*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Composer / Node
+vendor/
+node_modules/
+
+# Env / Config
+.env
+*.local
+
+# Logs
+*.log
